@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Optimización de cargas en hornos de recocido de acero
 
 Proyecto académico en Python para analizar datos industriales de recocido, estudiar los factores asociados con la duración de los ciclos y comparar estrategias de **asignación de cargas completas a hornos paralelos**.
@@ -213,3 +214,7 @@ El archivo industrial, datos derivados por carga, identificadores de materiales 
 
 ---
 Proyecto en desarrollo. Las cifras anteriores describen ejecuciones experimentales documentadas durante el desarrollo; deben reproducirse con el mismo dataset, partición, configuración y versión de dependencias antes de la entrega técnica final.
+=======
+# steel-annealing-optimization-public
+Programas realizados para la optimización de los procesos del acero, manteniendo confidencialidad de los datos utilizados.
+>>>>>>> 6272a79854b1b6d5868bc127bb2dc08ec3096703
