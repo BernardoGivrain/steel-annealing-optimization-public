@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Optimización de cargas en hornos de recocido de acero
 
 Proyecto académico en Python para analizar datos industriales de recocido, estudiar los factores asociados con la duración de los ciclos y comparar estrategias de **asignación de cargas completas a hornos paralelos**.
